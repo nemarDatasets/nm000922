@@ -1,0 +1,75 @@
+# Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Source
+
+- Repository: psycharchives (doi:10.23668/psycharchives.5215)
+- Dataset DOI: https://doi.org/10.23668/psycharchives.5215
+- URL: https://www.psycharchives.org/handle/20.500.12034/4628
+- Creators (repository metadata): Geißler, Christoph; Frings, Christian; Moeller, Birte
+- Publication year: 2021
+- Licence stated by the source: CC-BY-4.0
+- Associated paper: doi:10.1038/s41598-021-02247-6 (Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding) [repository metadata (unknown)]
+
+## Contents of this copy
+
+- Recordings converted: 25 of 25 selected (table files in the release); subjects: 25; total duration: 23.309 h.
+- fNIRS recording files found by the census, by format: {}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'stale-wrong-listing': 2, 'csv': 1, '': 1, 'stale-wrong-census-listing': 1}. They stay available from the source repository.
+- Not converted: Behavioral_Binding Data.csv (per-participant sex, age, mean reaction times, error rates and binding effects incl. neural binding effects per region; Vpn 1-25; decimal values written with comma separators) and Codebook.txt (its variable descriptions); they stay in the source release. The analysis code is a separate PsychArchives record (doi:10.23668/psycharchives.5214). The auxiliary channel (auxillary 'aux') of the toolbox objects and the toolbox probe optode coordinates are not converted.
+- Tasks (BIDS task labels): responsebinding.
+- Device (census): NIRx NIRSport.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 900}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 25 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- 25 participants (18 female; mean age 21.92, SD 2.66), Trier University psychology students or volunteers, normal or corrected-to-normal vision, no neurological history (paper). sub-<NNN> = source file RRB_VP<NNN>.nirs.
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. Source/detector indices are the source and detector numbers of the NIRS toolbox probe link table stored in each object (probe.link): 8 sources, 8 detectors, 18 channels (paper: sources AF3, AF4, AF7, AF8, F3, F4, FC1, FC2; detectors FP1, FP2, F1, F2, F5, F6, FC3, FC4); no positions are stored (optodes n/a). Events are the stimulus groups stored in each object (onset, duration, amplitude).
+- The release stores the fNIRS recordings as one NIRS Brain AnalyzIR toolbox (nirs-toolbox) nirs.core.Data object array in Neuro_Binding_Data.mat (variable raw, 25 objects, one per participant; Codebook.txt: "Neuronal response-response binding data (changes in oxygenated and deoxygenated hemoglobin as measured by functional near-infrared spectroscopy)" - the objects themselves hold the raw NIRSport recordings at 760 and 850 nm, from which the authors' code computes the hemoglobin changes). Each object was loaded from the NIRStar .nirs file RRB_VP<NNN>.nirs: 36 columns = 18 channels (8 sources, 8 detectors, probe.link) x 2 wavelengths, sampled every 0.128 s. Each object is selected by the source file name in its description; participant labels: sub-<NNN> = source file RRB_VP<NNN>.nirs (101-131 with gaps). The object's toolbox demographics field 'subject' numbers the objects 1-25 in this order; Behavioral_Binding Data.csv lists participants Vpn 1-25 (the release does not state that Vpn k is object k).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 25 of 25 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type); optode positions of the toolbox probe (probe.optodes) are not converted; stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out; stimulus names mapped to one spelling per trigger code (dataset config trial_type_map).
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Device | NIRx NIRSport (NIRStar recording software) | Geissler, Frings & Moeller 2021, Sci Rep 11, doi:10.1038/s41598-021-02247-6 (PMC8613220), Methods > fNIRS measurement | Hemodynamic changes were recorded with an eight source, eight detector, portable, time-multiplexed, two wavelengths NIRSport™ (NIRx Medical Technologies LLC, USA) fNIRS device. ... digitalized with NIRStar™ (NIRx Medical Technologies LLC, USA) recording software. | paper |
+| Wavelengths (nm) | 760, 850 | release data: probe.link 'type' column of every nirs.core.Data object in Neuro_Binding_Data.mat (760 / 850, 18 rows each) | link: source 1 detector 1 type 760; source 1 detector 1 type 850; ... (36 rows) | stated |
+| Sampling frequency (Hz) | 7.8125 | Geissler, Frings & Moeller 2021, Sci Rep, doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurement | Signals were recorded with a frequency of 7.81 Hz | paper |
+| Channel kinds | raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), 18 channels x 2 ... | release data (probe.link type = wavelength in nm; objects loaded from the NIRStar .nirs files RRB_VP<NNN>.nirs); authors' pipeline (PsychArchives doi:10.2366... | %Convert raw electrical data into optical density j = nirs.modules.OpticalDensity(j); %Calculate relative concentration change of blood types via modified %Beer-Lambert law j = nirs.modules.BeerLambertLaw(j); %Create object with blood types hb = j.run(raw); | stated |
+| Channel layout | 8 sources (AF3, AF4, AF7, AF8, F3, F4, FC1, FC2), 8 detectors (FP1, FP2, F1, ... | Geissler, Frings & Moeller 2021, Sci Rep, doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurement; probe.link of every object (18 source-detector pairs) | AF3, AF4, AF7, AF8, F3, F4, FC1 and FC2 were computed as source positions and FP1, FP2, F1, F2, F5, F6, FC3 and FC4 were computed as detector positions for optimal coverage of the MFG. This resulted in eighteen different channels | paper |
+| events | stim_channel1-4 A_PrimeTR_Prime_False; 5-12 B_PrimeTR_Prime_Correct; 13-16 H_... | PsychArchives doi:10.23668/psycharchives.5214, 'NIRS Toolbox Processing Pipeline for Neuro_Binding_Data.txt' (j.listOfChanges of nirs.modules.RenameStims) | 'stim_channel1','A_PrimeTR_Prime_False'; ... 'stim_channel29','D_ProbeTR_AllCorrect_RRRR'; 'stim_channel30','E_ProbeTR_AllCorrect_RRRC'; 'stim_channel31','F_ProbeTR_AllCorrect_RCRR'; 'stim_channel32','G_ProbeTR_AllCorrect_RCRC' | stated |
+| participants | 25 | Geissler, Frings & Moeller 2021, Sci Rep, doi:10.1038/s41598-021-02247-6, Methods > Participants | Twenty-five subjects were included in the study (18 female; mean age = 21.92, SD = 2.66) | paper |
+| licence | CC-BY-4.0 | DataCite https://api.datacite.org/dois/10.23668/psycharchives.5215 rightsList | CC-BY 4.0; Creative Commons Attribution 4.0 International (rightsIdentifier cc-by-4.0) | stated |
+
+- Wavelengths (nm): the paper says only "two wavelengths"; 760/850 nm is also the NIRSport specification (device-spec)
+- Sampling frequency (Hz): time vector of every object steps 0.128 s (min = max = 0.128) -> 7.8125 Hz
+- Channel kinds: unit not stated; values 0.0046-1.81 (paper: "raw voltage data was transformed into light-intensity data")
+- events: per object 32 trigger-test events (stored value 10, onsets 1.152-40.832 s) + 256 prime + 256 probe events (derived-from-data, all 25 objects)
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+
+## Events
+
+- 12800 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Events are the stimulus objects of each nirs.core.Data element (32 NIRStar trigger channels stim_channel1..32; onsets in seconds; durations n/a: each event carries an integer stored value of 508-7252 whose unit and meaning the release does not state, not seconds). Trigger channels are mapped to the condition labels of the authors' NIRS toolbox pipeline (PsychArchives doi:10.23668/psycharchives.5214, 'NIRS Toolbox Processing Pipeline for Neuro_Binding_Data.txt', nirs.modules.RenameStims): stim_channel1-4 -> A_PrimeTR_Prime_False (prime of a trial with a prime error), 5-12 -> B_PrimeTR_Prime_Correct (correct prime of a trial with a probe error), 13-16 -> H_PrimeTR_AllCorrect (prime of an error-free trial), 17-28 -> C_ProbeTR_AnyMistake (probe of a trial with an error), 29 -> D_ProbeTR_AllCorrect_RRRR, 30 -> E_ProbeTR_AllCorrect_RRRC, 31 -> F_ProbeTR_AllCorrect_RCRR, 32 -> G_ProbeTR_AllCorrect_RCRC (probes of error-free trials in the four response-relation conditions R1rR2r, R1rR2c, R1cR2r, R1cR2c; r = repetition, c = change of response 1 / response 2 from prime to probe). Per participant 256 prime and 256 probe events (paper: 256 experimental trials, 64 per condition). Each recording starts with a trigger test sequence (one event on each of the 32 channels at 1.152-40.832 s, 1.28 s apart, stored value 10); these 32 events are left out (min_stored_duration 20), as the authors' pipeline does ("%Remove Short Stimuli (mainly 2 und 3 Dummies) j = nirs.modules.RemoveShortStims (j);").
+
+## Known gaps
+
+- Raw NIRSport light intensities as stored by NIRStar in the .nirs files (unit not stated; values 0.0046-1.81 over the 25 objects) at 760 and 850 nm; no optical density or hemoglobin (the hemoglobin changes named in Codebook.txt are computed by the authors' code from these data)..
+- Event durations are n/a: the stored per-event values (508-7252, integers) have no stated unit or meaning..
+- Optode positions are not converted (the paper's montage: sources AF3, AF4, AF7, AF8, F3, F4, FC1, FC2; detectors FP1, FP2, F1, F2, F5, F6, FC3, FC4 of the 10-10 system)..
+- Participant sex/age (Behavioral_Binding Data.csv) are not merged into participants.tsv: the release does not state that Vpn k is object k..
+

@@ -1,0 +1,31 @@
+{
+  "Name": "Prefrontal fNIRS during action sequence response-response binding in 25 adults (Geißler et al. 2021)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Geißler, Christoph",
+    "Frings, Christian",
+    "Moeller, Birte"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.23668/psycharchives.5215",
+    "https://www.psycharchives.org/handle/20.500.12034/4628",
+    "https://doi.org/10.1038/s41598-021-02247-6"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "9008f420c3",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.23668/psycharchives.5215",
+      "URL": "https://www.psycharchives.org/handle/20.500.12034/4628"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-021-02247-6)."
+}

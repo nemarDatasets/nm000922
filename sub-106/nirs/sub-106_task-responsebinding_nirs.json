@@ -1,0 +1,68 @@
+{
+  "TaskName": "responsebinding",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 36,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 3360.13,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medical Technologies",
+  "ManufacturersModelName": "NIRSport",
+  "FactsProvenance": {
+    "device": {
+      "Value": "NIRx NIRSport (NIRStar recording software)",
+      "Confidence": "paper",
+      "Source": "Geissler, Frings & Moeller 2021, Sci Rep 11, doi:10.1038/s41598-021-02247-6 (PMC8613220), Methods > fNIRS measurement",
+      "Quote": "Hemodynamic changes were recorded with an eight source, eight detector, portable, time-multiplexed, two wavelengths NIRSport™ (NIRx Medical Technologies LLC, USA) fNIRS device. ... digitalized with NIRStar™ (NIRx Medical Technologies LLC, USA) recording software."
+    },
+    "wavelengths": {
+      "Value": [
+        760,
+        850
+      ],
+      "Confidence": "stated",
+      "Source": "release data: probe.link 'type' column of every nirs.core.Data object in Neuro_Binding_Data.mat (760 / 850, 18 rows each)",
+      "Quote": "link: source 1 detector 1 type 760; source 1 detector 1 type 850; ... (36 rows)",
+      "Note": "the paper says only \"two wavelengths\"; 760/850 nm is also the NIRSport specification (device-spec)"
+    },
+    "sampling_frequency": {
+      "Value": 7.8125,
+      "Confidence": "paper",
+      "Source": "Geissler, Frings & Moeller 2021, Sci Rep, doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurement",
+      "Quote": "Signals were recorded with a frequency of 7.81 Hz",
+      "Note": "time vector of every object steps 0.128 s (min = max = 0.128) -> 7.8125 Hz"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), 18 channels x 2 wavelengths",
+      "Confidence": "stated",
+      "Source": "release data (probe.link type = wavelength in nm; objects loaded from the NIRStar .nirs files RRB_VP<NNN>.nirs); authors' pipeline (PsychArchives doi:10.23668/psycharchives.5214) converts these objects to optical density and then hemoglobin",
+      "Quote": "%Convert raw electrical data into optical density j = nirs.modules.OpticalDensity(j); %Calculate relative concentration change of blood types via modified %Beer-Lambert law j = nirs.modules.BeerLambertLaw(j); %Create object with blood types hb = j.run(raw);",
+      "Note": "unit not stated; values 0.0046-1.81 (paper: \"raw voltage data was transformed into light-intensity data\")"
+    },
+    "layout": {
+      "Value": "8 sources (AF3, AF4, AF7, AF8, F3, F4, FC1, FC2), 8 detectors (FP1, FP2, F1, F2, F5, F6, FC3, FC4), 18 channels over the middle frontal gyrus; 10-10 NIRScap",
+      "Confidence": "paper",
+      "Source": "Geissler, Frings & Moeller 2021, Sci Rep, doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurement; probe.link of every object (18 source-detector pairs)",
+      "Quote": "AF3, AF4, AF7, AF8, F3, F4, FC1 and FC2 were computed as source positions and FP1, FP2, F1, F2, F5, F6, FC3 and FC4 were computed as detector positions for optimal coverage of the MFG. This resulted in eighteen different channels"
+    },
+    "events": {
+      "Value": "stim_channel1-4 A_PrimeTR_Prime_False; 5-12 B_PrimeTR_Prime_Correct; 13-16 H_PrimeTR_AllCorrect; 17-28 C_ProbeTR_AnyMistake; 29 D_ProbeTR_AllCorrect_RRRR; 30 E_ProbeTR_AllCorrect_RRRC; 31 F_ProbeTR_AllCorrect_RCRR; 32 G_ProbeTR_AllCorrect_RCRC",
+      "Confidence": "stated",
+      "Source": "PsychArchives doi:10.23668/psycharchives.5214, 'NIRS Toolbox Processing Pipeline for Neuro_Binding_Data.txt' (j.listOfChanges of nirs.modules.RenameStims)",
+      "Quote": "'stim_channel1','A_PrimeTR_Prime_False'; ... 'stim_channel29','D_ProbeTR_AllCorrect_RRRR'; 'stim_channel30','E_ProbeTR_AllCorrect_RRRC'; 'stim_channel31','F_ProbeTR_AllCorrect_RCRR'; 'stim_channel32','G_ProbeTR_AllCorrect_RCRC'",
+      "Note": "per object 32 trigger-test events (stored value 10, onsets 1.152-40.832 s) + 256 prime + 256 probe events (derived-from-data, all 25 objects)"
+    },
+    "participants": {
+      "Value": 25,
+      "Confidence": "paper",
+      "Source": "Geissler, Frings & Moeller 2021, Sci Rep, doi:10.1038/s41598-021-02247-6, Methods > Participants",
+      "Quote": "Twenty-five subjects were included in the study (18 female; mean age = 21.92, SD = 2.66)"
+    },
+    "licence": {
+      "Value": "CC-BY-4.0",
+      "Confidence": "stated",
+      "Source": "DataCite https://api.datacite.org/dois/10.23668/psycharchives.5215 rightsList",
+      "Quote": "CC-BY 4.0; Creative Commons Attribution 4.0 International (rightsIdentifier cc-by-4.0)"
+    }
+  }
+}

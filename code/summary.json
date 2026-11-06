@@ -1,0 +1,12 @@
+{
+  "id": "doi_10_23668_psycharchives_5215",
+  "cid": "doi:10.23668/psycharchives.5215",
+  "format": "table",
+  "n_selected": 25,
+  "n_ok": 25,
+  "n_fail": 0,
+  "subjects": 25,
+  "hours": 23.309,
+  "rt_all": true,
+  "converter_commit": "9008f420c3"
+}
