@@ -1,0 +1,100 @@
+{
+ "reader": "nirstoolbox",
+ "include_regex": "^Neuro_Binding_Data\\.mat$",
+ "extra_files": [
+  "Neuro_Binding_Data.mat"
+ ],
+ "expand": {
+  "axes": {
+   "vp": [
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "114",
+    "115",
+    "117",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "126",
+    "128",
+    "129",
+    "131"
+   ]
+  },
+  "entities": {
+   "sub": "{vp}"
+  }
+ },
+ "ntb": {
+  "var": "raw",
+  "select_regex": "[\\\\/]RRB_VP{vp}\\.nirs$",
+  "min_stored_duration": 20
+ },
+ "task": "responsebinding",
+ "subjects_expected": 25,
+ "subjects_evidence": "Neuro_Binding_Data.mat (variable raw) holds 25 nirs.core.Data objects, one per participant (source files RRB_VP101.nirs .. RRB_VP131.nirs, 25 distinct; toolbox demographics subject 1-25 in object order); Geissler, Frings & Moeller 2021, Sci Rep 11, doi:10.1038/s41598-021-02247-6 (PMC8613220), Methods: \"Twenty-five subjects were included in the study (18 female; mean age = 21.92, SD = 2.66)\"; the authors' code (PsychArchives doi:10.23668/psycharchives.5214) loops over 25 subjects (\"for o = 1:25\").",
+ "sidecar_meta": {
+  "ManufacturerName": "NIRx Medical Technologies",
+  "Model": "NIRSport"
+ },
+ "trial_type_map": {
+  "stim_channel1": "A_PrimeTR_Prime_False",
+  "stim_channel2": "A_PrimeTR_Prime_False",
+  "stim_channel3": "A_PrimeTR_Prime_False",
+  "stim_channel4": "A_PrimeTR_Prime_False",
+  "stim_channel5": "B_PrimeTR_Prime_Correct",
+  "stim_channel6": "B_PrimeTR_Prime_Correct",
+  "stim_channel7": "B_PrimeTR_Prime_Correct",
+  "stim_channel8": "B_PrimeTR_Prime_Correct",
+  "stim_channel9": "B_PrimeTR_Prime_Correct",
+  "stim_channel10": "B_PrimeTR_Prime_Correct",
+  "stim_channel11": "B_PrimeTR_Prime_Correct",
+  "stim_channel12": "B_PrimeTR_Prime_Correct",
+  "stim_channel13": "H_PrimeTR_AllCorrect",
+  "stim_channel14": "H_PrimeTR_AllCorrect",
+  "stim_channel15": "H_PrimeTR_AllCorrect",
+  "stim_channel16": "H_PrimeTR_AllCorrect",
+  "stim_channel17": "C_ProbeTR_AnyMistake",
+  "stim_channel18": "C_ProbeTR_AnyMistake",
+  "stim_channel19": "C_ProbeTR_AnyMistake",
+  "stim_channel20": "C_ProbeTR_AnyMistake",
+  "stim_channel21": "C_ProbeTR_AnyMistake",
+  "stim_channel22": "C_ProbeTR_AnyMistake",
+  "stim_channel23": "C_ProbeTR_AnyMistake",
+  "stim_channel24": "C_ProbeTR_AnyMistake",
+  "stim_channel25": "C_ProbeTR_AnyMistake",
+  "stim_channel26": "C_ProbeTR_AnyMistake",
+  "stim_channel27": "C_ProbeTR_AnyMistake",
+  "stim_channel28": "C_ProbeTR_AnyMistake",
+  "stim_channel29": "D_ProbeTR_AllCorrect_RRRR",
+  "stim_channel30": "E_ProbeTR_AllCorrect_RRRC",
+  "stim_channel31": "F_ProbeTR_AllCorrect_RCRR",
+  "stim_channel32": "G_ProbeTR_AllCorrect_RCRC"
+ },
+ "table_note": "The release stores the fNIRS recordings as one NIRS Brain AnalyzIR toolbox (nirs-toolbox) nirs.core.Data object array in Neuro_Binding_Data.mat (variable raw, 25 objects, one per participant; Codebook.txt: \"Neuronal response-response binding data (changes in oxygenated and deoxygenated hemoglobin as measured by functional near-infrared spectroscopy)\" - the objects themselves hold the raw NIRSport recordings at 760 and 850 nm, from which the authors' code computes the hemoglobin changes). Each object was loaded from the NIRStar .nirs file RRB_VP<NNN>.nirs: 36 columns = 18 channels (8 sources, 8 detectors, probe.link) x 2 wavelengths, sampled every 0.128 s. Each object is selected by the source file name in its description; participant labels: sub-<NNN> = source file RRB_VP<NNN>.nirs (101-131 with gaps). The object's toolbox demographics field 'subject' numbers the objects 1-25 in this order; Behavioral_Binding Data.csv lists participants Vpn 1-25 (the release does not state that Vpn k is object k).",
+ "events_note": "Events are the stimulus objects of each nirs.core.Data element (32 NIRStar trigger channels stim_channel1..32; onsets in seconds; durations n/a: each event carries an integer stored value of 508-7252 whose unit and meaning the release does not state, not seconds). Trigger channels are mapped to the condition labels of the authors' NIRS toolbox pipeline (PsychArchives doi:10.23668/psycharchives.5214, 'NIRS Toolbox Processing Pipeline for Neuro_Binding_Data.txt', nirs.modules.RenameStims): stim_channel1-4 -> A_PrimeTR_Prime_False (prime of a trial with a prime error), 5-12 -> B_PrimeTR_Prime_Correct (correct prime of a trial with a probe error), 13-16 -> H_PrimeTR_AllCorrect (prime of an error-free trial), 17-28 -> C_ProbeTR_AnyMistake (probe of a trial with an error), 29 -> D_ProbeTR_AllCorrect_RRRR, 30 -> E_ProbeTR_AllCorrect_RRRC, 31 -> F_ProbeTR_AllCorrect_RCRR, 32 -> G_ProbeTR_AllCorrect_RCRC (probes of error-free trials in the four response-relation conditions R1rR2r, R1rR2c, R1cR2r, R1cR2c; r = repetition, c = change of response 1 / response 2 from prime to probe). Per participant 256 prime and 256 probe events (paper: 256 experimental trials, 64 per condition). Each recording starts with a trigger test sequence (one event on each of the 32 channels at 1.152-40.832 s, 1.28 s apart, stored value 10); these 32 events are left out (min_stored_duration 20), as the authors' pipeline does (\"%Remove Short Stimuli (mainly 2 und 3 Dummies) j = nirs.modules.RemoveShortStims (j);\").",
+ "not_converted_note": "Not converted: Behavioral_Binding Data.csv (per-participant sex, age, mean reaction times, error rates and binding effects incl. neural binding effects per region; Vpn 1-25; decimal values written with comma separators) and Codebook.txt (its variable descriptions); they stay in the source release. The analysis code is a separate PsychArchives record (doi:10.23668/psycharchives.5214). The auxiliary channel (auxillary 'aux') of the toolbox objects and the toolbox probe optode coordinates are not converted.",
+ "known_gaps": [
+  "Raw NIRSport light intensities as stored by NIRStar in the .nirs files (unit not stated; values 0.0046-1.81 over the 25 objects) at 760 and 850 nm; no optical density or hemoglobin (the hemoglobin changes named in Codebook.txt are computed by the authors' code from these data).",
+  "Event durations are n/a: the stored per-event values (508-7252, integers) have no stated unit or meaning.",
+  "Optode positions are not converted (the paper's montage: sources AF3, AF4, AF7, AF8, F3, F4, FC1, FC2; detectors FP1, FP2, F1, F2, F5, F6, FC3, FC4 of the 10-10 system).",
+  "Participant sex/age (Behavioral_Binding Data.csv) are not merged into participants.tsv: the release does not state that Vpn k is object k."
+ ],
+ "participants_note": [
+  "25 participants (18 female; mean age 21.92, SD 2.66), Trier University psychology students or volunteers, normal or corrected-to-normal vision, no neurological history (paper). sub-<NNN> = source file RRB_VP<NNN>.nirs."
+ ],
+ "layout_note": "Source/detector indices are the source and detector numbers of the NIRS toolbox probe link table stored in each object (probe.link): 8 sources, 8 detectors, 18 channels (paper: sources AF3, AF4, AF7, AF8, F3, F4, FC1, FC2; detectors FP1, FP2, F1, F2, F5, F6, FC3, FC4)"
+}

@@ -1,0 +1,9 @@
+path	bytes	sha256	md5	repository_checksum	repository_checksum_check	screened_as	date_strings
+Behavioral_Binding Data.csv	7702	fc11468d501b38b587c9c0fc4c55f4e7b89ce6302a997c37253c5cb1fb8324b5	448a1d8ccd2ae61f87b6f41ac9761910	n/a	n/a	text	0
+Codebook.txt	2571	84fc557ab64fe0633e97de23aaac7bb0c6251d38da38cad96d7cdb9783c0b345	9d6d02a4cc4c45f8564fd0c45b95668a	n/a	n/a	text	0
+DL_DONE	142	f619a6534a17d9d166af96f6bc3b393864476528499da2c8947c4dc630368ee0	20655804b4dd1b5e72621d53fd53108d	n/a	n/a	text	1
+DL_DONE.stale-wrong-listing	142	b56227e13a3c94c9bcc088171548ef81e8582459531ecad1a2cef485376eeeff	49f667e4229aeef85b7260cd89e98615	n/a	n/a	text	1
+Download.stale-wrong-census-listing	7702	fc11468d501b38b587c9c0fc4c55f4e7b89ce6302a997c37253c5cb1fb8324b5	448a1d8ccd2ae61f87b6f41ac9761910	n/a	n/a	text	0
+MANIFEST.tsv	343	74ec6408f88b3f7017cdca4bbcdafcf2df6e0ca2196327c2c3911421b73a04bf	8d4f85c0702d3ce962a2d170532def4a	n/a	n/a	text	0
+MANIFEST.tsv.stale-wrong-listing	310	55c17af653ce26c8d92a9de8d480f53b2893891d215039baaa7c4ed6d63547a0	682f33bcea5ae49c710eae807c45ae55	n/a	n/a	text	0
+Neuro_Binding_Data.mat	171897613	a26be660c2b19b23164eac5db9211012296e379b416de0c8333262fbb35c6933	e632565dd0432ef3ed521f54d5ce28ca	n/a	n/a	mat	0

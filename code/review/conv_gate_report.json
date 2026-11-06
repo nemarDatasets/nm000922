@@ -1,0 +1,46 @@
+{
+ "id": "doi_10_23668_psycharchives_5215",
+ "cid": "doi:10.23668/psycharchives.5215",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 701,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 475,
+   "warning:JSON_KEY_RECOMMENDED": 226
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 25,
+  "ok": 25,
+  "data_exact": 25,
+  "n_times_ok": 25,
+  "time_equal": 25,
+  "mne_ok": 25
+ },
+ "events": {
+  "expected": 12800,
+  "tsv": 12800,
+  "src_stim_rows": 12800,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 157,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 157,
+ "bytes": 198898169,
+ "subjects": 25,
+ "hours": 23.309,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

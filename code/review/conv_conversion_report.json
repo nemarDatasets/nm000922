@@ -1,0 +1,1338 @@
+{
+  "id": "doi_10_23668_psycharchives_5215",
+  "cid": "doi:10.23668/psycharchives.5215",
+  "format": "table",
+  "formats_seen": {
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 25,
+  "recordings": [
+    {
+      "bids": "sub-101/nirs/sub-101_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 25869,
+      "n_times_out": 25869,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 25869,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3293.568,
+      "events_min_onset_s": 252.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3311.23,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-102/nirs/sub-102_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 26865,
+      "n_times_out": 26865,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 26865,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3427.072,
+      "events_min_onset_s": 372.48,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3438.72,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-103/nirs/sub-103_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 27414,
+      "n_times_out": 27414,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 27414,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3497.984,
+      "events_min_onset_s": 421.76,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3508.99,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-104/nirs/sub-104_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 27755,
+      "n_times_out": 27755,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 27755,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3527.68,
+      "events_min_onset_s": 476.544,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3552.64,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-105/nirs/sub-105_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 25890,
+      "n_times_out": 25890,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 25890,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3274.88,
+      "events_min_onset_s": 394.496,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3313.92,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-106/nirs/sub-106_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 26251,
+      "n_times_out": 26251,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 26251,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3342.08,
+      "events_min_onset_s": 362.112,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3360.13,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-107/nirs/sub-107_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 27827,
+      "n_times_out": 27827,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 27827,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3550.464,
+      "events_min_onset_s": 393.856,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3561.86,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-108/nirs/sub-108_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 26650,
+      "n_times_out": 26650,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 26650,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3403.904,
+      "events_min_onset_s": 431.36,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3411.2,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-109/nirs/sub-109_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 24790,
+      "n_times_out": 24790,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 24790,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3150.72,
+      "events_min_onset_s": 174.592,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3173.12,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-110/nirs/sub-110_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 25476,
+      "n_times_out": 25476,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 25476,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3242.368,
+      "events_min_onset_s": 407.04,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3260.93,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-111/nirs/sub-111_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 26067,
+      "n_times_out": 26067,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 26067,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3326.592,
+      "events_min_onset_s": 237.568,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3336.58,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-112/nirs/sub-112_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 26610,
+      "n_times_out": 26610,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 26610,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3399.168,
+      "events_min_onset_s": 416.768,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3406.08,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-114/nirs/sub-114_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 26082,
+      "n_times_out": 26082,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 26082,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3328.64,
+      "events_min_onset_s": 368.0,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3338.5,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-115/nirs/sub-115_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 25966,
+      "n_times_out": 25966,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 25966,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3309.824,
+      "events_min_onset_s": 411.264,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3323.65,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-117/nirs/sub-117_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 26010,
+      "n_times_out": 26010,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 26010,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3321.984,
+      "events_min_onset_s": 355.584,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3329.28,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-119/nirs/sub-119_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 27470,
+      "n_times_out": 27470,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 27470,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3508.608,
+      "events_min_onset_s": 386.944,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3516.16,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-120/nirs/sub-120_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 26144,
+      "n_times_out": 26144,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 26144,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3336.064,
+      "events_min_onset_s": 471.552,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3346.43,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-121/nirs/sub-121_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 25481,
+      "n_times_out": 25481,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 25481,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3250.688,
+      "events_min_onset_s": 288.384,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3261.57,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-122/nirs/sub-122_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 24903,
+      "n_times_out": 24903,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 24903,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3178.24,
+      "events_min_onset_s": 266.368,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3187.58,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-123/nirs/sub-123_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 24723,
+      "n_times_out": 24723,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 24723,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3158.912,
+      "events_min_onset_s": 261.248,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3164.54,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-124/nirs/sub-124_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 25680,
+      "n_times_out": 25680,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 25680,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3271.04,
+      "events_min_onset_s": 316.416,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3287.04,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-126/nirs/sub-126_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 27143,
+      "n_times_out": 27143,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 27143,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3467.136,
+      "events_min_onset_s": 338.816,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3474.3,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-128/nirs/sub-128_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 28823,
+      "n_times_out": 28823,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 28823,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3679.872,
+      "events_min_onset_s": 619.136,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3689.34,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-129/nirs/sub-129_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 24350,
+      "n_times_out": 24350,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 24350,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3094.4,
+      "events_min_onset_s": 283.136,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3116.8,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-131/nirs/sub-131_task-responsebinding_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 25340,
+      "n_times_out": 25340,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 512,
+      "events_out": 512,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 25340,
+      "mne_n_ch": 36,
+      "notes": [
+        "nirs-toolbox nirs.core.Data objects (MATLAB MCOS objects read with mat-io); channels from probe.link (source, detector, type)",
+        "stimulus events with a stored duration below 20 (dataset config min_stored_duration) are left out",
+        "optode positions of the toolbox probe (probe.optodes) are not converted",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 512,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 512,
+      "events_tsv": 512,
+      "events_max_onset_s": 3235.328,
+      "events_min_onset_s": 250.24,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 3243.52,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 25
+  },
+  "subjects": 25,
+  "subjects_census": "unknown",
+  "subjects_expected": 25,
+  "events_beyond_recording_ok": [],
+  "hours": 23.309,
+  "n_ok": 25,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 39.8,
+  "facts": {
+    "device": {
+      "value": "NIRx NIRSport (NIRStar recording software)",
+      "confidence": "paper"
+    },
+    "wavelengths": {
+      "value": [
+        760,
+        850
+      ],
+      "confidence": "stated"
+    },
+    "sampling_frequency": {
+      "value": 7.8125,
+      "confidence": "paper"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), 18 channels x 2 wavelengths",
+      "confidence": "stated"
+    },
+    "layout": {
+      "value": "8 sources (AF3, AF4, AF7, AF8, F3, F4, FC1, FC2), 8 detectors (FP1, FP2, F1, F2, F5, F6, FC3, FC4), 18 channels over the middle frontal gyrus; 10-10 NIRScap",
+      "confidence": "paper"
+    },
+    "events": {
+      "value": "stim_channel1-4 A_PrimeTR_Prime_False; 5-12 B_PrimeTR_Prime_Correct; 13-16 H_PrimeTR_AllCorrect; 17-28 C_ProbeTR_AnyMistake; 29 D_ProbeTR_AllCorrect_RRRR; 30 E_ProbeTR_AllCorrect_RRRC; 31 F_ProbeTR_AllCorrect_RCRR; 32 G_ProbeTR_AllCorrect_RCRC",
+      "confidence": "stated"
+    },
+    "participants": {
+      "value": 25,
+      "confidence": "paper"
+    },
+    "licence": {
+      "value": "CC-BY-4.0",
+      "confidence": "stated"
+    }
+  }
+}

@@ -73,3 +73,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - Optode positions are not converted (the paper's montage: sources AF3, AF4, AF7, AF8, F3, F4, FC1, FC2; detectors FP1, FP2, F1, F2, F5, F6, FC3, FC4 of the 10-10 system)..
 - Participant sex/age (Behavioral_Binding Data.csv) are not merged into participants.tsv: the release does not state that Vpn k is object k..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/psycharchives_10.23668_psycharchives.5215/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
