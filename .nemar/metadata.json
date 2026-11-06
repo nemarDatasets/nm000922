@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Geißler, Christoph": {},
+    "Frings, Christian": {},
+    "Moeller, Birte": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.23668/psycharchives.5215",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-021-02247-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000922",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000922",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.23668/psycharchives.5214",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Prefrontal fNIRS during action sequence response-response binding in 25 adults (Geißler et al. 2021)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "189 MB (26 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 25 adults performing a task on response-response binding in action sequences, with coverage of the prefrontal cortex (middle frontal gyrus). The data are continuous-wave recordings at 760 and 850 nm from 18 source-detector channels, collected with a NIRx NIRSport. They are converted to BIDS-NIRS (SNIRF) from the original PsychArchives release.",
+  "methods_description": "Hemodynamic changes were recorded with an eight-source, eight-detector NIRx NIRSport continuous-wave fNIRS device (760 and 850 nm, 7.81 Hz) using NIRStar software. The 18 channels covered the prefrontal cortex. Participants were Trier University students or volunteers who performed a response-response binding task.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "response-response binding"
+    },
+    {
+      "term": "action sequences"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "3275a066f6376b6501abf5ec15e9ca4c6bb5806c1e9d252d0ed727911413e54a"
+}
