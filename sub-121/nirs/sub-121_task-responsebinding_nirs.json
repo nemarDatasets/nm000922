@@ -64,5 +64,8 @@
       "Source": "DataCite https://api.datacite.org/dois/10.23668/psycharchives.5215 rightsList",
       "Quote": "CC-BY 4.0; Creative Commons Attribution 4.0 International (rightsIdentifier cc-by-4.0)"
     }
-  }
+  },
+  "NIRSPlacementScheme": "montage relative to the 10-10 system, with reference to AF3, AF4, AF7, AF8, F3, F4, over middle frontal gyrus (bilateral) (see README)",
+  "CapManufacturer": "NIRx",
+  "CapManufacturersModelName": "NIRScap"
 }

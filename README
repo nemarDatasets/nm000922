@@ -79,3 +79,15 @@ Acquisition facts that the recording files do not state, with where each value c
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+
+## Paper and verification
+
+- Paper: Christoph Felix Geissler (first author) (2021). Illuminating the prefrontal neural correlates of action sequence disassembling in response–response binding. Scientific Reports. https://doi.org/10.1038/s41598-021-02247-6
+- Association with this dataset: confirmed (data statement: PsychArchives record 'Dataset for:' this article / deposit ReferencesAndLinks https://doi.org/10.23668/psycharchives.5215 and doi 10.1038/s41598 [...]; N: 25 subjects / deposit 25 sub-* folders, 25 recordings; task: prime-probe response-response binding task / deposit TaskName responsebinding; device: NIRSport (NIRx), 8 sources, 8 detectors, 18 channels, 7.81 Hz / deposit NIRSport (NIRx), 7.8125 Hz, 760/850; 8 sources, 8 detectors, 18 pairs; authors: Geißler C, Frings C, Moeller B / deposit same three authors).
+- Checked against this deposit at commit 5cd390c83425 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.1038_s41598-021-02247-6.pdf, sourcedata/paper/10.1038_s41598-021-02247-6.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (7): device.make (NIRx); device.model (NIRSport); device.sampling_rate_hz (7.81); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (18); participants.n (25).
+- Filled in from the paper (3): CapManufacturer = NIRx in *_nirs.json (25 files) (doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27); CapManufacturersModelName = NIRScap in *_nirs.json (25 files) (doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27); NIRSPlacementScheme = montage relative to the 10-10 system, with reference to AF3, AF4, AF7, AF8, F3, F4, over middle frontal gyrus (bilateral [...] in *_nirs.json (25 files) (doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27; rule: descriptive).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (4): placement.regions (middle frontal gyrus (bilateral)); participants.age_mean (21.92); participants.age_sd (2.66); participants.population (adults).
+- Disagrees (0): nothing.
+- Ethics: stated in the paper (doi:10.1038/s41598-021-02247-6, Methods > Participants, paragraph 22); the quote is withheld by the privacy screen.

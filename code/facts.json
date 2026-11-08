@@ -54,6 +54,123 @@
       "confidence": "stated",
       "source": "DataCite https://api.datacite.org/dois/10.23668/psycharchives.5215 rightsList",
       "quote": "CC-BY 4.0; Creative Commons Attribution 4.0 International (rightsIdentifier cc-by-4.0)"
+    },
+    "device.make": {
+      "value": "NIRx",
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "two wavelengths NIRSport™ (NIRx Medical Technologies LLC, USA) fNIRS device",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.model": {
+      "value": "NIRSport",
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "two wavelengths NIRSport™ (NIRx Medical Technologies LLC, USA) fNIRS device",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.sampling_rate_hz": {
+      "value": 7.81,
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "Signals were recorded with a frequency of 7.81 Hz",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_sources": {
+      "value": 8,
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "Hemodynamic changes were recorded with an eight source, eight detector, portable, time-multiplexed, two wavelengths NIRSport",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_detectors": {
+      "value": 8,
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "Hemodynamic changes were recorded with an eight source, eight detector, portable, time-multiplexed, two wavelengths NIRSport",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_channels": {
+      "value": 18,
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "This resulted in eighteen different channels each recording the MFG with a specificity of 22.44% or greater",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.system": {
+      "value": "10-10",
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "Optodes were fixed in a standard, 10–10 NIRScaps™ (NIRx Medical Technologies LLC, USA).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.anchors_10_20": {
+      "value": [
+        "AF3",
+        "AF4",
+        "AF7",
+        "AF8",
+        "F3",
+        "F4",
+        "FC1",
+        "FC2",
+        "FP1",
+        "FP2",
+        "F1",
+        "F2",
+        "F5",
+        "F6",
+        "FC3",
+        "FC4"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "AF3, AF4, AF7, AF8, F3, F4, FC1 and FC2 were computed as source positions and FP1, FP2, F1, F2, F5, F6, FC3 and FC4 were computed as detector positions for optimal coverage of the MFG.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (every optode site: first 8 = sources, last 8 = detectors (fOLD design))"
+    },
+    "placement.holder": {
+      "value": "standard 10-10 NIRScap (NIRx)",
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "Optodes were fixed in a standard, 10–10 NIRScaps™ (NIRx Medical Technologies LLC, USA).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "middle frontal gyrus (bilateral)"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > fNIRS measurment, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "were computed as detector positions for optimal coverage of the MFG",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (ROIs left/right anterior DLPFC)"
+    },
+    "participants.n": {
+      "value": 25,
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > Participants, paragraph 22 (paper/report match 2026-11-08)",
+      "quote": "Twenty-five subjects were included in the study (18 female; mean age = 21.92, SD = 2.66)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_mean": {
+      "value": 21.92,
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > Participants, paragraph 22 (paper/report match 2026-11-08)",
+      "quote": "Twenty-five subjects were included in the study (18 female; mean age = 21.92, SD = 2.66)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_sd": {
+      "value": 2.66,
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > Participants, paragraph 22 (paper/report match 2026-11-08)",
+      "quote": "Twenty-five subjects were included in the study (18 female; mean age = 21.92, SD = 2.66)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "paper",
+      "source": "paper doi:10.1038/s41598-021-02247-6, Methods > Participants, paragraph 22 (paper/report match 2026-11-08)",
+      "quote": "all of whom participated either as part of the curriculum for the psychology bachelor at Trier University",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (students / volunteers)"
     }
   },
   "confidence_classes": {
