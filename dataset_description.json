@@ -27,5 +27,9 @@
       "URL": "https://www.psycharchives.org/handle/20.500.12034/4628"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-021-02247-6)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-021-02247-6).",
+  "Funding": [
+    "Deutsche Forschungsgemeinschaft, FOR 2790",
+    "Deutsche Forschungsgemeinschaft, MO 2839/2-2"
+  ]
 }
