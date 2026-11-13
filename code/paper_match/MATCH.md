@@ -2,7 +2,7 @@
 
 - Paper: Christoph Felix Geissler (first author) (2021). Illuminating the prefrontal neural correlates of action sequence disassembling in response–response binding. Scientific Reports. https://doi.org/10.1038/s41598-021-02247-6
 - Association: confirmed (data statement: PsychArchives record 'Dataset for:' this article / deposit ReferencesAndLinks https://doi.org/10.23668/psycharchives.5215 and doi 10.1038/s41598 [...]; N: 25 subjects / deposit 25 sub-* folders, 25 recordings; task: prime-probe response-response binding task / deposit TaskName responsebinding; device: NIRSport (NIRx), 8 sources, 8 detectors, 18 channels, 7.81 Hz / deposit NIRSport (NIRx), 7.8125 Hz, 760/850; 8 sources, 8 detectors, 18 pairs; authors: Geißler C, Frings C, Moeller B / deposit same three authors).
-- Match made by the facts lane against commit 5cd390c83425ebdc9389d97742b99c4d4ca4daf7; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 5cd390c83425 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
