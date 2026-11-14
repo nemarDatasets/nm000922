@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Prefrontal fNIRS during action sequence response-response binding in 25 adults (Geißler et al. 2021)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 25 adults performing a response-response binding task involving action sequence disassembling. Continuous-wave data at 760 and 850 nm were acquired with a NIRx NIRSport device over 18 channels covering the middle frontal gyrus. This copy is a BIDS-NIRS (SNIRF) conversion of the public PsychArchives release accompanying Geißler et al. (2021).",
-  "methods_description": "Hemodynamic changes were recorded with an eight-source, eight-detector NIRx NIRSport continuous-wave fNIRS system (760 and 850 nm, 7.81 Hz) using NIRStar software. Eighteen channels covered prefrontal regions, particularly the middle frontal gyrus. Participants were 25 university students or volunteers performing a response-response binding paradigm.",
+  "title": "Prefrontal fNIRS during response-response binding of action sequences in adults (Geissler et al. 2021)",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 25 healthy adults performing a response-response binding task involving action sequence disassembling. Recordings were made with a NIRx NIRSport device (8 sources, 8 detectors, 18 channels, 760 and 850 nm) covering the prefrontal cortex, and are provided in BIDS-NIRS (SNIRF) format. The data support investigation of the prefrontal neural correlates of binding and retrieval of action sequences.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a portable, time-multiplexed NIRx NIRSport system and NIRStar software at about 7.81 Hz, using 18 source-detector channels over prefrontal cortex at 760 and 850 nm. Participants were 25 university students who performed a response-response binding paradigm. Raw light-intensity signals were converted unchanged to SNIRF CW amplitude channels, with stimulus events retained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,6 +14,9 @@
   "keywords": [
     {
       "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "response-response binding"
@@ -27,10 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -60,13 +60,23 @@
       "relation_type": "References"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "FOR 2790"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "MO 2839/2-2"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
   "sizes": [
-    "354 MB (34 files)"
+    "355 MB (35 files)"
   ],
   "formats": [
     ".5215/DL_DONE",
@@ -84,15 +94,5 @@
     ".tsv",
     ".txt"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "FOR 2790"
-    },
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "MO 2839/2-2"
-    }
-  ],
-  "source_hash": "8f34e79727302ac912b0f4d4954cda058cecfa0637d7c7773dfd80407bf0ad81"
+  "source_hash": "4620287e811919a13170a45f4e865e16745e244bf6e47bd0fc4964904a9c3cc8"
 }
