@@ -1,3 +1,6 @@
+1.0.6
+  - In 1 document under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized"; all other content is unchanged.
+
 1.0.5
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
