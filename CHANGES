@@ -1,3 +1,9 @@
+1.0.7
+  - Name changed to "Prefrontal fNIRS during response-response binding of action sequences in adults (Geissler et al. 2021)" (was "Prefrontal fNIRS during action sequence response-response binding in 25 adults (Geißler et al. 2021)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+  - EthicsApprovals added: approving committee and approval number as printed in the associated paper (doi:10.1038/s41598-021-02247-6)
+
 1.0.6
   - In 1 document under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized"; all other content is unchanged.
 
