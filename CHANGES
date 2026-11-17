@@ -1,3 +1,6 @@
+1.0.8
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.7
   - Name changed to "Prefrontal fNIRS during response-response binding of action sequences in adults (Geissler et al. 2021)" (was "Prefrontal fNIRS during action sequence response-response binding in 25 adults (Geißler et al. 2021)")
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
