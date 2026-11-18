@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS during response-response binding of action sequences in adults (Geissler et al. 2021)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 25 healthy adults performing a response-response binding task involving action sequence disassembling. Recordings were made with a NIRx NIRSport device (8 sources, 8 detectors, 18 channels, 760 and 850 nm) covering the prefrontal cortex, and are provided in BIDS-NIRS (SNIRF) format. The data support investigation of the prefrontal neural correlates of binding and retrieval of action sequences.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a portable, time-multiplexed NIRx NIRSport system and NIRStar software at about 7.81 Hz, using 18 source-detector channels over prefrontal cortex at 760 and 850 nm. Participants were 25 university students who performed a response-response binding paradigm. Raw light-intensity signals were converted unchanged to SNIRF CW amplitude channels, with stimulus events retained.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 25 adults performing a response-response binding task, used to examine prefrontal neural correlates of action sequence disassembling. Continuous-wave data were acquired over the prefrontal cortex with a NIRx NIRSport device (8 sources, 8 detectors, 18 channels, 760 and 850 nm). The data are converted to BIDS-NIRS (SNIRF) from the public PsychArchives release.",
+  "methods_description": "Hemodynamic changes were recorded with an eight-source, eight-detector NIRx NIRSport device at 7.81 Hz and two wavelengths (760 and 850 nm). Optodes were placed over the prefrontal cortex (middle frontal gyrus coverage), giving 18 channels. Participants completed a response-response binding task. Stimulus events come from the toolbox objects.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -94,5 +94,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "4620287e811919a13170a45f4e865e16745e244bf6e47bd0fc4964904a9c3cc8"
+  "source_hash": "e5f80d427d5132798810bf789932bcd9617af79a2d00cbf414c052482448cbd6"
 }
