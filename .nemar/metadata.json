@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Prefrontal fNIRS during response-response binding of action sequences in adults (Geissler et al. 2021)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 adults performing a response-response binding task. It targets prefrontal neural correlates of action sequence disassembling. Continuous-wave recordings at 760 and 850 nm were made with a NIRx NIRSport over the prefrontal cortex (18 channels) and converted to BIDS-NIRS (SNIRF) from the public PsychArchives release.",
-  "methods_description": "Hemodynamic changes were recorded with an eight-source, eight-detector NIRSport (NIRx) continuous-wave fNIRS device at 760 and 850 nm, sampled at 7.81 Hz and digitized with NIRStar software. Eighteen channels were placed to cover the middle frontal gyrus. Participants performed a response-response binding task, and stimulus events are stored in the SNIRF files.",
+  "title": "Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding (fNIRS)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-response binding task. It targets the prefrontal neural correlates of action sequence disassembling, with coverage of the middle frontal gyrus. Data were recorded with a NIRx NIRSport device (8 sources, 8 detectors, 18 channels, 760 and 850 nm) and converted to BIDS-NIRS in SNIRF format from the public PsychArchives release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an 8-source, 8-detector NIRx NIRSport system at 7.81 Hz and two wavelengths (760 and 850 nm), using NIRStar software. Optodes were placed over the prefrontal cortex, covering the middle frontal gyrus, and gave 18 channels. Participants performed a response-response binding task. Raw light-intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,7 @@
       "term": "response-response binding"
     },
     {
-      "term": "action sequences"
+      "term": "action sequence"
     },
     {
       "term": "Prefrontal Cortex",
@@ -30,7 +30,7 @@
       "term": "near-infrared spectroscopy"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -92,7 +92,8 @@
     ".stale-wrong-census-listing",
     ".stale-wrong-listing",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "91f95e62a963971463d2ac178812cad3415bdc3b669aea5bce4263de844a6da9"
+  "source_hash": "c63cd1d6554d800970152482284e978ec5afec6d268ccc4d277ba486888f5c91"
 }
