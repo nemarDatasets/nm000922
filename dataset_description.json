@@ -1,5 +1,5 @@
 {
-  "Name": "Prefrontal fNIRS during response-response binding of action sequences in adults (Geissler et al. 2021)",
+  "Name": "Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
