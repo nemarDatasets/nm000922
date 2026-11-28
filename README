@@ -60,7 +60,12 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Optode positions
 
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- The recording files now carry optode positions (SNIRF probe/sourcePos3D and detectorPos3D, millimetres) and optodes.tsv lists the same coordinates.
+- Source: the probe.optodes table of the NIRS-toolbox objects in the release file 'Neuro_Binding_Data.mat' (Name Source-0001..0008 / Detector-0001..0008, X, Y, Z, Units 'mm'). Values are written as stored; nothing was fitted, scaled or re-referenced.
+- All 25 objects of the file hold identical coordinates: this is the montage layout of the probe, not per-participant digitised positions.
+- The release does not name the coordinate frame, so coordsystem.json says 'Other'. The coordinates give the arrangement of the optodes and their source-detector distances; they are not stated to be head, MNI or 10-20 coordinates.
+- Source-detector distances computed from these positions: 29.8-41.9 mm (median 35.8 mm) over the 18 measured pairs.
+- Added on 2026-11-28; signal samples, time vectors, channel lists, wavelengths and events are unchanged.
 
 ## Events
 
@@ -71,7 +76,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - Raw NIRSport light intensities as stored by NIRStar in the .nirs files (unit not stated; values 0.0046-1.81 over the 25 objects) at 760 and 850 nm; no optical density or hemoglobin (the hemoglobin changes named in Codebook.txt are computed by the authors' code from these data)..
 - Event durations are n/a: the stored per-event values (508-7252, integers) have no stated unit or meaning..
-- Optode positions are not converted (the paper's montage: sources AF3, AF4, AF7, AF8, F3, F4, FC1, FC2; detectors FP1, FP2, F1, F2, F5, F6, FC3, FC4 of the 10-10 system)..
+- Optode positions were added on 2026-11-28 from files of the release (see Optode positions).
 - Participant sex/age (Behavioral_Binding Data.csv) are not merged into participants.tsv: the release does not state that Vpn k is object k..
 
 ## Source data, code and quality checks (version 1.0.1)
