@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-response binding task. It targets the prefrontal neural correlates of action sequence disassembling, with coverage of the middle frontal gyrus. Data were recorded with a NIRx NIRSport device (8 sources, 8 detectors, 18 channels, 760 and 850 nm) and converted to BIDS-NIRS in SNIRF format from the public PsychArchives release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an 8-source, 8-detector NIRx NIRSport system at 7.81 Hz and two wavelengths (760 and 850 nm), using NIRStar software. Optodes were placed over the prefrontal cortex, covering the middle frontal gyrus, and gave 18 channels. Participants performed a response-response binding task. Raw light-intensity data were converted to SNIRF without filtering or resampling.",
+  "title": "Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-response binding task. It investigates prefrontal neural correlates of action sequence disassembling, with a NIRx NIRSport covering the middle frontal gyrus. The data are a BIDS-NIRS (SNIRF) conversion of the public PsychArchives release.",
+  "methods_description": "Hemodynamic changes were recorded with an eight-source, eight-detector NIRx NIRSport continuous-wave device at 760 and 850 nm, sampled at 7.81 Hz, with 18 channels over prefrontal cortex. Raw light-intensity recordings were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -76,7 +75,7 @@
     "nirs"
   ],
   "sizes": [
-    "355 MB (35 files)"
+    "545 MB (60 files)"
   ],
   "formats": [
     ".5215/DL_DONE",
@@ -95,5 +94,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c63cd1d6554d800970152482284e978ec5afec6d268ccc4d277ba486888f5c91"
+  "source_hash": "6df3707d52b659052d14481eb08764daebfaaca0b9a70834972bf6db92c708ed"
 }
