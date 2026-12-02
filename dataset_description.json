@@ -23,7 +23,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.23668/psycharchives.5215",
+      "DOI": "10.23668/psycharchives.5215",
       "URL": "https://www.psycharchives.org/handle/20.500.12034/4628"
     }
   ],
@@ -35,5 +35,5 @@
   "EthicsApprovals": [
     "local ethical review committee at the University of Trier (Decision regarding motion 72/2018)"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
