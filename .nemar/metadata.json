@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-response binding task. It investigates prefrontal neural correlates of action sequence disassembling, with a NIRx NIRSport covering the middle frontal gyrus. The data are a BIDS-NIRS (SNIRF) conversion of the public PsychArchives release.",
-  "methods_description": "Hemodynamic changes were recorded with an eight-source, eight-detector NIRx NIRSport continuous-wave device at 760 and 850 nm, sampled at 7.81 Hz, with 18 channels over prefrontal cortex. Raw light-intensity recordings were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-response binding task. It was collected to examine prefrontal neural correlates of action sequence disassembling. The recordings were made with a continuous-wave NIRSport device over prefrontal sites and have been converted to BIDS-NIRS (SNIRF) from the original PsychArchives release.",
+  "methods_description": "Hemodynamic changes were recorded with an eight-source, eight-detector NIRx NIRSport continuous-wave fNIRS system (760 and 850 nm, 18 channels, 7.81 Hz sampling) using NIRStar software. Participants performed a response binding task over prefrontal sites. Raw light-intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,17 +19,16 @@
       "term": "response-response binding"
     },
     {
-      "term": "action sequence"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "action sequences"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -83,8 +82,6 @@
     ".json",
     ".mat",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -94,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6df3707d52b659052d14481eb08764daebfaaca0b9a70834972bf6db92c708ed"
+  "source_hash": "f40c889f2144e071eff91709ca54cc76308eeb0b4e99311a811fb44ee691876a"
 }
