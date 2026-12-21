@@ -1,9 +1,9 @@
 # Review packet: doi_10_23668_psycharchives_5215
 
 - cid: doi:10.23668/psycharchives.5215 | family: NIRS-toolbox nirs.core.Data (.mat) | census format: NIRS-toolbox nirs.core.Data (.mat) | device: NIRx NIRSport | licence: CC-BY-4.0 | census hours  | census participants 25
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/doi_10_23668_psycharchives_5215/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/9008f420c3/scripts/fnirs_bids (commit 9008f420c3)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/9008f420c3/scripts/fnirs_bids/configs/doi_10_23668_psycharchives_5215.json
+- BIDS tree: <PATH_TO_DATA><WORK_ROOT><PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA><WORK_ROOT>/code/9008f420c3/scripts/fnirs_bids (commit 9008f420c3)
+- dataset config: <PATH_TO_DATA><WORK_ROOT>/code/9008f420c3/scripts/fnirs_bids/configs/doi_10_23668_psycharchives_5215.json
 
 ## Gate report
 ```json
@@ -110,10 +110,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (conversion scripts, scripts/fnirs_bids)",
       "Version": "9008f420c3",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/dataset-maintainers/conversion scripts/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR copy"
     }
   ],
   "SourceDatasets": [
@@ -169,7 +169,7 @@ sub-131
 ```
 # Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding (fNIRS)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR dataset of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). This BIDS-NIRS dataset is a conversion of the public source release. Cite both the source release and associated paper.
 
 ## Source
 

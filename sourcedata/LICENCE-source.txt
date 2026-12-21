@@ -1,4 +1,1 @@
-Licence of the original release (doi:10.23668/psycharchives.5215) as stated by the source: CC-BY-4.0
-Licence URL: unknown
-Licence statement source: unknown
-Redistribution (census reading of the licence): unknown
+Original release (DOI: 10.23668/psycharchives.5215): CC-BY-4.0.

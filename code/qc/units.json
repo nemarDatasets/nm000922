@@ -1,7 +1,7 @@
 {
  "id": "doi_10_23668_psycharchives_5215",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/doi_10_23668_psycharchives_5215/bids",
+ "tree": "<PATH_TO_DATA><WORK_ROOT><PATH_TO_DATA>",
  "n_recordings": 25,
  "n_read": 25,
  "read_errors": [],

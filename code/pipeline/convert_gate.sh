@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # convert_gate.sh <plan id> <code snapshot dir> [limit]: convert one dataset and run its gates (inside a Job).
-# Tree: R6/work/<id>/bids ; reports: R6/work/<id>/conv/{conversion_report,gate_report}.json ; status: R6/work/<id>/STATE
+# Tree: "<WORK_ROOT>"/<id>/bids ; reports: "<WORK_ROOT>"/<id>/conv/{conversion_report,gate_report}.json ; status: "<WORK_ROOT>"/<id>/STATE
 # An existing non-empty tree is moved aside (bids.prev-<ts>), never deleted. One converter at a time per dataset (LOCK dir).
 set -uo pipefail
-R6=/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104
-ROOT=/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005
+R6="${DATA_DIR:-.}"
+ROOT="${DATA_DIR:-.}"
 ID=$1; SNAP=$2; LIM=${3:-0}
-W=$R6/work/$ID; T=$W/bids; C=$W/conv
+W=$"<WORK_ROOT>"/$ID; T=$W/bids; C=$W/conv
 mkdir -p $W
 say(){ echo "$(date -u +%FT%TZ) ${JOB_NAME:-?} $*" | tee -a $W/STATE; }
 mkdir $W/LOCK 2>/dev/null || { say "SKIP locked by $(cat $W/LOCK/owner 2>/dev/null)"; exit 5; }

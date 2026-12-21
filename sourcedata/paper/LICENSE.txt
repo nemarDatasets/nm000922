@@ -1,9 +1,5 @@
 Paper: Illuminating the prefrontal neural correlates of action sequence disassembling in response–response binding
 DOI: https://doi.org/10.1038/s41598-021-02247-6
 Journal / year: Scientific Reports 2021
-File: 10.1038_s41598-021-02247-6.pdf (sha256 e311f1eaae868c96a73ed7d3489eb528d7492286188b621c584f44b3b0913a5d, 1310597 bytes), included unchanged.
-PDF downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC8613220.1/PMC8613220.1.pdf (publishedVersion (PMC)).
-PDF licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC8613220.1/PMC8613220.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true).
-File: 10.1038_s41598-021-02247-6.txt: plain text of the copy at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8613220 (publishedVersion (PMC)); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000922.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:33:47Z.
-Please cite the paper; the licence terms above apply to these files.
+License: CC-BY-4.0.
+The included article PDF and its plain-text version are provided under that license.

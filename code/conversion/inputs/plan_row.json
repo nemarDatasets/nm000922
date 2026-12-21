@@ -2,7 +2,7 @@
  "id": "doi_10_23668_psycharchives_5215",
  "cid": "doi:10.23668/psycharchives.5215",
  "decision": "convert",
- "reason": "goal300 new",
+ "reason": "conversion workflow new",
  "family": "NIRS-toolbox nirs.core.Data (.mat)",
  "fam_order": "1",
  "hours": "",
@@ -13,6 +13,6 @@
  "size_gb": "",
  "n_files": "",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/doi_10_23668_psycharchives_5215",
+ "local_path": "<PATH_TO_DATA><WORK_ROOT>/raw/doi_10_23668_psycharchives_5215",
  "title": "Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding"
 }

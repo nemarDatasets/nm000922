@@ -1,7 +1,7 @@
 {
  "cid": "doi:10.23668/psycharchives.5215",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/doi_10_23668_psycharchives_5215",
+ "target_dir": "<PATH_TO_DATA><WORK_ROOT>/raw/doi_10_23668_psycharchives_5215",
  "time": "2026-11-05T21:24:40Z",
  "recordings": [],
  "sidecars": [],
