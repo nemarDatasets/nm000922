@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-response binding task. It was collected to examine prefrontal neural correlates of action sequence disassembling. The recordings were made with a continuous-wave NIRSport device over prefrontal sites and have been converted to BIDS-NIRS (SNIRF) from the original PsychArchives release.",
-  "methods_description": "Hemodynamic changes were recorded with an eight-source, eight-detector NIRx NIRSport continuous-wave fNIRS system (760 and 850 nm, 18 channels, 7.81 Hz sampling) using NIRStar software. Participants performed a response binding task over prefrontal sites. Raw light-intensity data were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-binding task, used to study prefrontal neural correlates of action sequence disassembling in response-response binding. Data were recorded with a NIRx NIRSport device (18 source-detector pairs, 7.81 Hz) and converted to BIDS-NIRS (SNIRF) format from the public PsychArchives release. The dataset includes the original source files, an fNIRS montage derivative, and quality-check materials.",
+  "methods_description": "fNIRS data were acquired with a NIRx NIRSport system with 36 channels (18 source-detector pairs at two wavelengths) sampled at 7.8125 Hz during a response-binding task. Raw light-intensity values were written to SNIRF without filtering, resampling, cropping, or rescaling, and events correspond to stimulus groups from the source objects.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,19 +16,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "response-response binding"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "response-response binding"
     },
     {
       "term": "action sequences"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -51,11 +53,6 @@
       "identifier": "https://nemar.org/dataset/nm000922",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.23668/psycharchives.5214",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -77,19 +74,17 @@
     "545 MB (60 files)"
   ],
   "formats": [
-    ".5215/DL_DONE",
     ".csv",
+    ".html",
     ".json",
     ".mat",
     ".md",
     ".py",
     ".sh",
     ".snirf",
-    ".stale-wrong-census-listing",
-    ".stale-wrong-listing",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "f40c889f2144e071eff91709ca54cc76308eeb0b4e99311a811fb44ee691876a"
+  "source_hash": "c7eca3785ebbb50a5f5192b5186ae46f1a03256afb2f567a18c691f1b233ea09"
 }
