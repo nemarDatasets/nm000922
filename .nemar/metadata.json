@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-binding task, used to study prefrontal neural correlates of action sequence disassembling in response-response binding. Data were recorded with a NIRx NIRSport device (18 source-detector pairs, 7.81 Hz) and converted to BIDS-NIRS (SNIRF) format from the public PsychArchives release. The dataset includes the original source files, an fNIRS montage derivative, and quality-check materials.",
-  "methods_description": "fNIRS data were acquired with a NIRx NIRSport system with 36 channels (18 source-detector pairs at two wavelengths) sampled at 7.8125 Hz during a response-binding task. Raw light-intensity values were written to SNIRF without filtering, resampling, cropping, or rescaling, and events correspond to stimulus groups from the source objects.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-binding task, used to investigate prefrontal neural correlates of action sequence disassembling in response-response binding. Data were recorded with a NIRx NIRSport device (18 source-detector pairs, 7.81 Hz) and converted to BIDS-NIRS (SNIRF) format from the public PsychArchives release. A minimized behavioural table and codebook are included as source data.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system using 18 source-detector pairs at two wavelengths (36 channels) at a sampling rate of about 7.81 Hz. Raw light-intensity values were written to SNIRF without filtering, resampling, cropping, or rescaling, and events were derived from stimulus groups in the source objects.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "response-response binding"
     },
     {
-      "term": "action sequences"
+      "term": "action sequence"
     },
     {
       "term": "BIDS-NIRS"
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c7eca3785ebbb50a5f5192b5186ae46f1a03256afb2f567a18c691f1b233ea09"
+  "source_hash": "86eff5e5d9fcfe2cda76f7c67d7bd25e376476de4d14dc658c7595762449aa83"
 }
