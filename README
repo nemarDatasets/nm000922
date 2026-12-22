@@ -11,8 +11,9 @@ BIDS-NIRS (BIDS 1.10, SNIRF) conversion of the public PsychArchives release, DOI
 - Sampling rate: 7.81 Hz (7.8125 Hz from the stored 0.128 s interval).
 - Total recording duration: 23.31 hours.
 - Device: NIRx NIRSport. Task: responsebinding.
-- Source data: 10 files in `sourcedata/`, including the eight-file original release (`Neuro_Binding_Data.mat`, `Behavioral_Binding Data.csv` with unlinked participant rows `Vpn` 1..104, `Codebook.txt`, etc.) and paper materials.
-- Participants: 18 female; mean age 21.92 years (SD 2.66), as reported in the associated paper. Participant demographics are not mapped to BIDS IDs because the release does not establish that correspondence.
+- Source data (`sourcedata/psycharchives_10.23668_psycharchives.5215/`): the release recording file `Neuro_Binding_Data.mat` (unchanged), a minimized copy of `Behavioral_Binding Data.csv` with its `sex` and `age` columns removed, `Codebook.txt` with the two matching variable descriptions removed, `MANIFEST.tsv`, and `EXCLUDED.tsv`. The complete behavioural table stays at PsychArchives.
+- The behavioural table identifies rows by the release's own participant number (`Vpn`): 22 rows use the same numbers as the BIDS labels (`104`..`131`) and three rows are numbered `1`, `2` and `3`. The release does not state how those three rows relate to the recordings.
+- Participants: 18 female; mean age 21.92 years (SD 2.66), as reported in the associated paper. Individual ages and sex are not included in this dataset.
 
 ## Citation
 
@@ -30,11 +31,11 @@ Raw light-intensity values were written to SNIRF without filtering, resampling, 
 ├── code/                 Conversion, processing, quality checks, and inputs
 ├── derivatives/          fNIRS montage and neural report
 ├── participants.tsv
-├── sourcedata/           Original release, paper, and source documentation
+├── sourcedata/           Release recording file, minimized behavioural table, codebook, paper text, and source documentation
 ├── sub-*/                BIDS-NIRS recordings and sidecars
 └── dataset_description.json
 ```
 
 ## License and ethics
 
-This dataset is licensed under CC-BY-4.0. The ethics approval reported in `dataset_description.json` is the local ethical review committee at the University of Trier (Decision regarding motion 72/2018).
+This dataset is licensed under CC-BY-4.0. Ethics approval, quoted from the associated article (https://doi.org/10.1038/s41598-021-02247-6): "Furthermore, the local ethical review committee at the University of Trier evaluated and approved the study (Decision regarding motion 72/2018, 11.12.2018)."

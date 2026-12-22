@@ -2,4 +2,4 @@ Paper: Illuminating the prefrontal neural correlates of action sequence disassem
 DOI: https://doi.org/10.1038/s41598-021-02247-6
 Journal / year: Scientific Reports 2021
 License: CC-BY-4.0.
-The included article PDF and its plain-text version are provided under that license.
+The included plain-text version of the article is provided under that license.

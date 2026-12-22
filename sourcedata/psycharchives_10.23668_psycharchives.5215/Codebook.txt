@@ -1,1 +1,29 @@
-/annex/objects/SHA256E-s2571--84fc557ab64fe0633e97de23aaac7bb0c6251d38da38cad96d7cdb9783c0b345.txt
+Codebook for
+Dataset for Geissler, C. F., Frings, C., & Moeller, B. (2021) Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding
+
+Datafile Descriptions:
+
+Behavioral_Binding_Data.csv
+- Sample data and behavioral response-response binding data (reaction times and accuracies)
+- Variable deswcription:
+
+Vpn:					Participant number
+PercentErrors:				Percent of erroneous probe 2 responses
+MeanReactionTime:			Mean reaction time in milliseconds for correct probe 2 responses
+R1rR2rMeanReactionTime:			Mean reaction time in milliseconds for correct probe 2 responses in probes with full response repetition
+R1rR2cMeanReactionTime:			Mean reaction time in milliseconds for correct probe 2 responses in probes with first response repetitions and second response changes
+R1cR2rMeanReactionTime:			Mean reaction time in milliseconds for correct probe 2 responses in probes with first response changes and second response repetitions
+R1cR2cMeanReactionTime:			Mean reaction time in milliseconds for correct probe 2 responses in probes with full response change
+PercentErrorR1rR2r:			Percent of erroneous probe 2 responses in probes with full response repetition
+PercentErrorR1rR2c:			Percent of erroneous probe 2 responses in probes with first response repetitions and second response changes
+PercentErrorR1cR2r:			Percent of erroneous probe 2 responses in probes with first response changes and second response repetitions
+PercentErrorR1cR2c:			Percent of erroneous probe 2 responses in probes with full response change
+BindingEffectReactionTimes:		Binding effect in reaction times in milliseconds
+BindingEffectPerctentErrors:		Binding effect in erroneous responses in percent
+NeuralBindingEffectlaMFGoxyHB:		Binding effect in neural activation in the left anterior middle frontal gyrus in oxygenated blood
+NeuralBindingEffectlaMFGdeoxyHB:	Binding effect in neural activation in the left anterior middle frontal gyrus in deoxygenated blood
+NeuralBindingEffectraMFGoxyHB:		Binding effect in neural activation in the right anterior middle frontal gyrus in oxygenated blood
+NeuralBindingEffectraMFGdeoxyHB:	Binding effect in neural activation in the right anterior middle frontal gyrus in deoxygenated blood
+
+Neuro_Binding_Data.mat
+- Neuronal response-response binding data (changes in oxygenated and deoxygenated hemoglobin as measured by functional near-infrared spectroscopy)
