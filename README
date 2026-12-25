@@ -1,5 +1,7 @@
 # Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41598--021--02247--6-blue)](https://doi.org/10.1038/s41598-021-02247-6)
 
 BIDS-NIRS (BIDS 1.10, SNIRF) conversion of the public PsychArchives release, DOI [10.23668/psycharchives.5215](https://doi.org/10.23668/psycharchives.5215). The conversion preserves signal values and timing. Dataset license: CC-BY-4.0.

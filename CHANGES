@@ -1,4 +1,5 @@
 1.0.16	2026-12-22
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Removed remaining personal contact details and workstation or cluster identifiers from code/ and derivative metadata; no file was removed.
 	- sourcedata/: replaced the behavioural table with a minimized copy without the sex and age columns, matched the codebook to it, and corrected MANIFEST.tsv to the files in the tree.
 	- README and sourcedata/README now describe exactly the source files present; EthicsApprovals now quotes the article's approval sentence.

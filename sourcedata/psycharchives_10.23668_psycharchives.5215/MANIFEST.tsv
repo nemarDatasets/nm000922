@@ -1,4 +1,0 @@
-path	bytes	sha256	md5	repository_checksum	repository_checksum_check	screened_as	date_strings
-Behavioral_Binding Data.csv	7454	4e1a44096b8911d1b4837fe16d190e6d80010b94a0fdb26020ad08ed2eac8ece	4f33dcc5e8a00a6179f1fcad6e1c9b5e	n/a	n/a	text	0
-Codebook.txt	2449	6cc3053b5bc8a70f21b1c77e181dcbc26bf5d1ac4fb0545dd4792d7b084f88de	d5426b995d35f058d8652a4c396a05f4	n/a	n/a	text	0
-Neuro_Binding_Data.mat	171897613	a26be660c2b19b23164eac5db9211012296e379b416de0c8333262fbb35c6933	e632565dd0432ef3ed521f54d5ce28ca	n/a	n/a	mat	0

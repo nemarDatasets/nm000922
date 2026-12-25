@@ -1,5 +1,0 @@
-Paper: Illuminating the prefrontal neural correlates of action sequence disassembling in response–response binding
-DOI: https://doi.org/10.1038/s41598-021-02247-6
-Journal / year: Scientific Reports 2021
-License: CC-BY-4.0.
-The included plain-text version of the article is provided under that license.
