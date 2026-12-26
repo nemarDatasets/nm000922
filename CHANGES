@@ -2,6 +2,7 @@
 	- README: removed statements about source files that are no longer in this dataset; added a Source section stating what was converted.
 	- code/: conversion/run.sh now takes the folder of a downloaded PsychArchives release; removed conversion/inputs/census_measure.json, an outdated file listing, and set its few needed values in reproduce.py.
 	- code/pipeline/: removed references to unrelated datasets from two code comments.
+	- Removed code/paper_match/, working notes comparing the dataset with the article.
 	- derivatives/fnirs-montage/README.md: states that the recordings now carry optode positions and that the text files it quotes are from an earlier version.
 	- No recording, channel, event or participant file changed.
 
@@ -9,7 +10,7 @@
 	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Removed remaining personal contact details and workstation or cluster identifiers from code/ and derivative metadata; no file was removed.
 	- sourcedata/: replaced the behavioural table with a minimized copy without the sex and age columns, matched the codebook to it, and corrected MANIFEST.tsv to the files in the tree.
-	- README and sourcedata/README now describe exactly the source files present; EthicsApprovals now quotes the article's approval sentence.
+	- README and the source-file notes described the source files then present; EthicsApprovals now quotes the article's approval sentence.
 	- Regenerated derivatives/neuralreport/ on this revision. No recording, event or participant value was changed.
 
 1.0.15	2026-12-21
