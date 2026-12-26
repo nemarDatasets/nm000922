@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for: Illuminating the prefrontal neural correlates of action sequence disassembling in response-response binding",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-binding task. The study examined prefrontal neural correlates of action sequence disassembling in response-response binding. Data were recorded with a NIRx NIRSport system (18 source-detector pairs, two wavelengths) and converted to BIDS-NIRS (SNIRF) from the public PsychArchives release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport device at approximately 7.81 Hz using 18 source-detector pairs at two wavelengths (36 channels). Raw light-intensity values were written to SNIRF without filtering, resampling, cropping, or rescaling. Events correspond to stimulus groups from the source objects.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 25 participants performing a response-binding task, which probes prefrontal neural correlates of action sequence disassembling in response-response binding. Data were recorded with a NIRx NIRSport system (18 source-detector pairs, two wavelengths, 7.81 Hz) and converted to BIDS-NIRS (SNIRF) without filtering or resampling. It is a conversion of the public PsychArchives release accompanying the associated Scientific Reports article.",
+  "methods_description": "fNIRS data were acquired with a NIRx NIRSport device using 18 source-detector pairs (36 channels, two wavelengths) at a sampling rate of about 7.81 Hz while participants performed a response-binding task. Raw light-intensity values were written to SNIRF without filtering, resampling, cropping, or rescaling, and events were derived from stimulus groups in the source objects.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -71,7 +71,7 @@
     "nirs"
   ],
   "sizes": [
-    "545 MB (60 files)"
+    "381 MB (59 files)"
   ],
   "formats": [
     ".html",
@@ -84,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "efd8681039946b9bc85c011e8fac010c99cfae64e0a30e61d144e218b7155c50"
+  "source_hash": "3c689df8cf324e4e8e03444087cad0cbed5c620e7be2f15090078527c9178f34"
 }
