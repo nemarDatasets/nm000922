@@ -1,4 +1,4 @@
-"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (conversion workflow)."""
+"""Run fnirs_bids.convert with the bundled census inputs and a downloaded copy of the release as the release root (conversion workflow)."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):
@@ -19,7 +19,8 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# file-type counts of the release; the converter reads the recordings themselves from the .mat file
+meas = {'cid': plan['cid'], 'recordings': [], 'participants': [], 'exts': {'mat': 1, 'csv': 1, 'txt': 1}}
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

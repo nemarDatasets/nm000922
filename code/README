@@ -2,7 +2,7 @@
 
 - conversion/scripts/: the fnirs_bids converter exactly as it was at commit 9008f420c3 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/doi_10_23668_psycharchives_5215.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/psycharchives_10.23668_psycharchives.5215/ into a new directory (python + requirements.txt).
+- conversion/run.sh: re-runs the conversion from a downloaded copy of the PsychArchives release (not included here) into a new directory (python + requirements.txt).
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.

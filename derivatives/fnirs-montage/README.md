@@ -1,6 +1,8 @@
 # fnirs-montage derivative of nm000922 (tier T7p: placements stated in the dataset's own text)
 
-The recordings of this dataset carry no optode positions. This derivative (montage workflow_v24, base commit `05802d730fcebf4eeb602e33cf7e232c8fe01c20`, refs/remotes/origin/main of the paper workflow clone) records the placements the dataset's own paper text, README, dataset_description.json and sourcedata documentation state, with the quoted line, file and line number as evidence. Raw files are not modified.
+Note: this derivative was made from an earlier version of the dataset, whose recordings carried no optode positions. The recordings now carry the 3-D positions of the source probe table (see the `*_optodes.tsv` and `*_coordsystem.json` files). The sourcedata text files named below, and the quoted README lines, belong to that earlier version and are not in the current tree.
+
+This derivative (montage workflow_v24, base commit `05802d730fcebf4eeb602e33cf7e232c8fe01c20`, refs/remotes/origin/main of the paper workflow clone) records the placements the dataset's own paper text, README, dataset_description.json and sourcedata documentation state, with the quoted line, file and line number as evidence. Raw files are not modified.
 
 ## Tier T7p (heuristic)
 
